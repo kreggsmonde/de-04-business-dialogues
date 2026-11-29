@@ -386,6 +386,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.16,
     "video_file": "podcast_ep43_20261128_084601.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 44,
+    "topic": "Die Kunst der strategischen Brückenbildung: Konsens über Abgründe hinweg schaffen",
+    "date": "2026-11-29T08:45:12.537067",
+    "duration_sec": 1308.58,
+    "duration_min": 21.81,
+    "video_file": "podcast_ep44_20261129_082926.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
