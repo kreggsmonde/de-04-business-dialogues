@@ -404,6 +404,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.14,
     "video_file": "podcast_ep45_20261130_093829.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 46,
+    "topic": "Die Kunst der strategischen Agenda-Verschiebung: Den Kurs diskret neu definieren",
+    "date": "2026-12-01T17:36:00.962863",
+    "duration_sec": 1378.25,
+    "duration_min": 22.97,
+    "video_file": "podcast_ep46_20261201_171914.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
