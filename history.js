@@ -413,6 +413,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.97,
     "video_file": "podcast_ep46_20261201_171914.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 47,
+    "topic": "Die Kunst der strategischen Subtext-Entschlüsselung: Verborgene Botschaften im Top-Management erkennen",
+    "date": "2026-12-02T22:56:17.875736",
+    "duration_sec": 1454.57,
+    "duration_min": 24.24,
+    "video_file": "podcast_ep47_20261202_223312.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
