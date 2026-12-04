@@ -422,6 +422,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.24,
     "video_file": "podcast_ep47_20261202_223312.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 48,
+    "topic": "The High-Stakes Negotiation Playbook",
+    "date": "2026-12-04T02:13:45.855749",
+    "duration_sec": 1540.94,
+    "duration_min": 25.68,
+    "video_file": "podcast_ep48_20261204_015253.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
