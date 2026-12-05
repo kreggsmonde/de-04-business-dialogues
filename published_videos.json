@@ -430,5 +430,14 @@
     "duration_min": 25.68,
     "video_file": "podcast_ep48_20261204_015253.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 49,
+    "topic": "Die Kunst der strategischen Rückendeckung: Wie Sie Verbündete im Top-Management gewinnen und sichern",
+    "date": "2026-12-05T09:10:40.560184",
+    "duration_sec": 1440.55,
+    "duration_min": 24.01,
+    "video_file": "podcast_ep49_20261205_085422.mp4",
+    "platform": "None"
   }
 ]
