@@ -439,5 +439,14 @@
     "duration_min": 24.01,
     "video_file": "podcast_ep49_20261205_085422.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 50,
+    "topic": "Die Kunst der strategischen Symbiose: Win-Win-Situationen im Machtkampf schaffen",
+    "date": "2026-12-06T09:00:46.837424",
+    "duration_sec": 1314.74,
+    "duration_min": 21.91,
+    "video_file": "podcast_ep50_20261206_083952.mp4",
+    "platform": "None"
   }
 ]
