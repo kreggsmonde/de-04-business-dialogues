@@ -448,5 +448,14 @@
     "duration_min": 21.91,
     "video_file": "podcast_ep50_20261206_083952.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 51,
+    "topic": "Die Kunst der strategischen Nicht-Verhandlung: Wann Schweigen und Abwarten Gold wert ist",
+    "date": "2026-12-07T09:53:37.127234",
+    "duration_sec": 1258.1,
+    "duration_min": 20.97,
+    "video_file": "podcast_ep51_20261207_093752.mp4",
+    "platform": "None"
   }
 ]
