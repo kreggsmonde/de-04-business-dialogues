@@ -458,6 +458,15 @@ const PODCAST_HISTORY = [
     "duration_min": 20.97,
     "video_file": "podcast_ep51_20261207_093752.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 52,
+    "topic": "Die Kunst der strategischen Rückeroberung: Verlorenes Terrain im Projekt zurückgewinnen",
+    "date": "2026-12-08T11:58:52.605847",
+    "duration_sec": 1468.22,
+    "duration_min": 24.47,
+    "video_file": "podcast_ep52_20261208_114520.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
