@@ -476,6 +476,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.86,
     "video_file": "podcast_ep53_20261209_122936.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 54,
+    "topic": "Die Kunst der strategischen Informationsbremse: Wann weniger Wissen mehr Macht bedeutet",
+    "date": "2026-12-10T15:24:21.503592",
+    "duration_sec": 1320.19,
+    "duration_min": 22.0,
+    "video_file": "podcast_ep54_20261210_151123.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
