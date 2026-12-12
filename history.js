@@ -494,6 +494,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.7,
     "video_file": "podcast_ep55_20261211_161342.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 56,
+    "topic": "Die Kunst der strategischen Ankündigung: Souveränität in der Kommunikation von Veränderungen",
+    "date": "2026-12-12T15:51:03.682132",
+    "duration_sec": 1435.56,
+    "duration_min": 23.93,
+    "video_file": "podcast_ep56_20261212_152906.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
