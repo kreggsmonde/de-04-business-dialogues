@@ -503,6 +503,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.93,
     "video_file": "podcast_ep56_20261212_152906.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 57,
+    "topic": "Die Kunst der strategischen Ankersetzung: Wie Sie Erwartungen im Vorfeld steuern",
+    "date": "2026-12-13T14:30:32.403819",
+    "duration_sec": 1404.6,
+    "duration_min": 23.41,
+    "video_file": "podcast_ep57_20261213_141639.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
