@@ -511,5 +511,14 @@
     "duration_min": 23.41,
     "video_file": "podcast_ep57_20261213_141639.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 58,
+    "topic": "Die Kunst der strategischen Einhegung: Grenzen setzen im Dialog ohne zu verletzen",
+    "date": "2026-12-14T15:42:53.217091",
+    "duration_sec": 1382.57,
+    "duration_min": 23.04,
+    "video_file": "podcast_ep58_20261214_152553.mp4",
+    "platform": "None"
   }
 ]
