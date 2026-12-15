@@ -521,6 +521,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.04,
     "video_file": "podcast_ep58_20261214_152553.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 59,
+    "topic": "Die Kunst der strategischen Agenda-Moderation: Den Diskurs im Top-Management lenken",
+    "date": "2026-12-15T20:26:03.445662",
+    "duration_sec": 1425.12,
+    "duration_min": 23.75,
+    "video_file": "podcast_ep59_20261215_200806.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
