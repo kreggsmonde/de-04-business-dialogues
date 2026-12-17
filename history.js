@@ -539,6 +539,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.07,
     "video_file": "podcast_ep60_20261216_121124.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 61,
+    "topic": "Die Kunst der strategischen Reflexion: Aus Fehlern lernen und Innovationen im Top-Management fördern",
+    "date": "2026-12-17T07:20:33.555615",
+    "duration_sec": 1416.45,
+    "duration_min": 23.61,
+    "video_file": "podcast_ep61_20261217_065933.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
