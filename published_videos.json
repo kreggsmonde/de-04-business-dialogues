@@ -547,5 +547,14 @@
     "duration_min": 23.61,
     "video_file": "podcast_ep61_20261217_065933.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 62,
+    "topic": "Die Kunst der strategischen Nachverhandlung: Wenn das Erreichte nur der Anfang ist",
+    "date": "2026-12-18T06:43:12.647874",
+    "duration_sec": 1347.0,
+    "duration_min": 22.45,
+    "video_file": "podcast_ep62_20261218_062253.mp4",
+    "platform": "None"
   }
 ]
