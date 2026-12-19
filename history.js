@@ -557,6 +557,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.45,
     "video_file": "podcast_ep62_20261218_062253.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 63,
+    "topic": "Die Kunst der strategischen Informationsfilterung: Relevanz im Informationsüberfluss neu definieren",
+    "date": "2026-12-19T06:18:29.137996",
+    "duration_sec": 1381.15,
+    "duration_min": 23.02,
+    "video_file": "podcast_ep63_20261219_060030.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
