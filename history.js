@@ -584,6 +584,15 @@ const PODCAST_HISTORY = [
     "duration_min": 25.81,
     "video_file": "podcast_ep65_20261221_070037.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 66,
+    "topic": "Die Kunst der strategischen Abgrenzung: Grenzen setzen im Top-Management ohne Gesichtsverlust",
+    "date": "2026-12-22T07:39:14.192043",
+    "duration_sec": 1332.89,
+    "duration_min": 22.21,
+    "video_file": "podcast_ep66_20261222_072603.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
