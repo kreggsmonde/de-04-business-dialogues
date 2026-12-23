@@ -593,6 +593,15 @@ const PODCAST_HISTORY = [
     "duration_min": 22.21,
     "video_file": "podcast_ep66_20261222_072603.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 67,
+    "topic": "Die Kunst der strategischen Gegenfrage: Souveränität im Verhör der Chefetage meistern",
+    "date": "2026-12-23T07:15:37.799665",
+    "duration_sec": 1380.96,
+    "duration_min": 23.02,
+    "video_file": "podcast_ep67_20261223_065850.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
