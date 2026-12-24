@@ -602,6 +602,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.02,
     "video_file": "podcast_ep67_20261223_065850.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 68,
+    "topic": "Die Kunst der strategischen Gegenofferte: Den Spieß im Verhandlungsraum umdrehen",
+    "date": "2026-12-24T07:31:16.273991",
+    "duration_sec": 1373.04,
+    "duration_min": 22.88,
+    "video_file": "podcast_ep68_20261224_071239.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
