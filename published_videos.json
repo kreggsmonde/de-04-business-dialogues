@@ -610,5 +610,14 @@
     "duration_min": 22.88,
     "video_file": "podcast_ep68_20261224_071239.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 69,
+    "topic": "Die Kunst der strategischen Vorstoßentscheidung: Wann und wie man die Initiative ergreift",
+    "date": "2026-12-25T07:50:54.652657",
+    "duration_sec": 1310.26,
+    "duration_min": 21.84,
+    "video_file": "podcast_ep69_20261225_073048.mp4",
+    "platform": "None"
   }
 ]
