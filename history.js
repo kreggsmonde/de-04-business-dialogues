@@ -620,6 +620,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.84,
     "video_file": "podcast_ep69_20261225_073048.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 70,
+    "topic": "Die Kunst der strategischen Stille: Wann Zurückhaltung mehr Einfluss bringt als Worte",
+    "date": "2026-12-26T07:26:27.332338",
+    "duration_sec": 1498.82,
+    "duration_min": 24.98,
+    "video_file": "podcast_ep70_20261226_070459.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
