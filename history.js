@@ -638,6 +638,15 @@ const PODCAST_HISTORY = [
     "duration_min": 21.75,
     "video_file": "podcast_ep71_20261227_065652.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 72,
+    "topic": "Die Kunst der strategischen Falltür: Unerwartete Wendungen im Management-Dialog meistern",
+    "date": "2026-12-28T08:14:30.746088",
+    "duration_sec": 1385.4,
+    "duration_min": 23.09,
+    "video_file": "podcast_ep72_20261228_075311.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
