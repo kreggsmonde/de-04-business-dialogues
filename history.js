@@ -647,6 +647,15 @@ const PODCAST_HISTORY = [
     "duration_min": 23.09,
     "video_file": "podcast_ep72_20261228_075311.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 73,
+    "topic": "Die Kunst der strategischen Antizipation: Zukünftige Herausforderungen im Management voraussehen und gestalten",
+    "date": "2026-12-29T08:13:10.028493",
+    "duration_sec": 1460.59,
+    "duration_min": 24.34,
+    "video_file": "podcast_ep73_20261229_075844.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
