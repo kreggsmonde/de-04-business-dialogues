@@ -655,5 +655,14 @@
     "duration_min": 24.34,
     "video_file": "podcast_ep73_20261229_075844.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 74,
+    "topic": "Die Kunst der strategischen Projektübernahme: Souveräner Übergang und Neuausrichtung kritischer Initiativen",
+    "date": "2026-12-30T08:04:30.649222",
+    "duration_sec": 1321.39,
+    "duration_min": 22.02,
+    "video_file": "podcast_ep74_20261230_074511.mp4",
+    "platform": "None"
   }
 ]
