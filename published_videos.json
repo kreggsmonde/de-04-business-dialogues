@@ -664,5 +664,14 @@
     "duration_min": 22.02,
     "video_file": "podcast_ep74_20261230_074511.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 75,
+    "topic": "Die Kunst der strategischen Ausweichmanöver: Souveränität in heiklen Führungssituationen",
+    "date": "2026-12-31T08:08:26.669165",
+    "duration_sec": 1573.49,
+    "duration_min": 26.22,
+    "video_file": "podcast_ep75_20261231_074804.mp4",
+    "platform": "None"
   }
 ]
