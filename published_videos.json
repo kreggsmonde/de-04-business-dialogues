@@ -673,5 +673,14 @@
     "duration_min": 26.22,
     "video_file": "podcast_ep75_20261231_074804.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 76,
+    "topic": "Die Kunst der strategischen Informations-Selektion: Der wertvollste Rohstoff im Top-Management",
+    "date": "2027-01-01T08:19:51.445962",
+    "duration_sec": 1466.23,
+    "duration_min": 24.44,
+    "video_file": "podcast_ep76_20270101_075842.mp4",
+    "platform": "None"
   }
 ]
