@@ -683,6 +683,15 @@ const PODCAST_HISTORY = [
     "duration_min": 24.44,
     "video_file": "podcast_ep76_20270101_075842.mp4",
     "platform": "None"
+  },
+  {
+    "episode": 77,
+    "topic": "Die Kunst der strategischen Rückversicherung: Vertrauen aufbauen und Absicherung in entscheidenden Momenten schaffen",
+    "date": "2027-01-02T07:57:38.254782",
+    "duration_sec": 1507.17,
+    "duration_min": 25.12,
+    "video_file": "podcast_ep77_20270102_073747.mp4",
+    "platform": "None"
   }
 ];
 if (typeof module !== 'undefined' && module.exports) { module.exports = PODCAST_HISTORY; }
